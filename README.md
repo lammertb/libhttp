@@ -1,5 +1,10 @@
 # LibHTTP
 
+> [!IMPORTANT]
+> As of 26 December 2026, this repository is archived and read-only. The reason is that with the current advancements in AI, the importance of open source has shifted from being useful to the community to being useful to large corporations that train their greedy models on it while feeding their investors.
+> 
+> *Lammert Bies*
+
 **The official home of LibHTTP is [www.libhttp.org](http://www.libhttp.org)**
 
 Project Mission
